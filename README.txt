@@ -5,7 +5,7 @@ Balancing maximum and zero-field pressure drops in a magnetorheological valve wi
 
 1. Scope and use
 
-The dataset covers valve design and optimization, magnetic field and pressure drop simulations, and comparisons of prototype pressure drops. The valve uses MRF-J25T magnetorheological fluid and a 600-turn excitation coil. The pressure drop curves cover 0–1.2 A in increments of 0.1 A. Flow rates range from 0.8 to 4.0 L/min. Simulation and prototype test datasets are provided in separate workbooks.
+The dataset covers valve design and optimization, magnetic field and pressure drop simulations, and comparisons of prototype pressure drops. The valve uses MRF-J25T magnetorheological fluid and a 600-turn excitation coil. The pressure drop curves cover 0–1.2 A in increments of 0.1 A; the upper current limit of each flow-rate curve depends on the flow rate (0.9–1.2 A). Flow rates range from 0.8 to 4.0 L/min. Simulation and prototype test datasets are provided in separate workbooks.
 
 2. Files, worksheets and variables
 
@@ -39,10 +39,10 @@ The first column gives current in A. The next four columns give inlet-to-outlet 
 
 Fig10_11_Optimized (Figs. 10 and 11(a–d))
 Fig11_Baseline (Fig. 11(a–d))
-The first column gives excitation current in A. The next four columns give pressure drop in MPa at 0.8, 1.6, 2.4 and 4.0 L/min, respectively. The optimized values retain three decimal places and the baseline values two. Match the two sheets by current and flow rate.
+The first column gives excitation current in A. The next four columns give pressure drop in MPa at 0.8, 1.6, 2.4 and 4.0 L/min, respectively. Both the optimized and baseline values retain three decimal places. Each flow rate covers its effective current range (0.8 L/min: 0–1.2 A; 1.6 L/min: 0–1.1 A; 2.4 L/min: 0–1.0 A; 4.0 L/min: 0–0.9 A); cells beyond this range are blank. Match the two sheets by current and flow rate.
 
 T12_T13_Prototype_summary (Tables 12 and 13)
-The worksheet reports pressure drops at 1.2 and 0 A and the corresponding percentage changes. Percentage change = (optimized − baseline) / baseline × 100%. The calculation uses the two-decimal values in the article tables.  At 4.0 L/min, the baseline and optimized adjustable ranges are 6.28 and 20.57 MPa, respectively.
+Table 12 lists the pressure drops and percentage changes at the end-point current of each flow rate (1.2, 1.1, 1.0 and 0.9 A for 0.8, 1.6, 2.4 and 4.0 L/min, respectively, corresponding to the rated gear-pump pressure); Table 13 lists the values and percentage changes at 0 A. Percentage change = (optimized − baseline) / baseline × 100%, computed directly from the three-decimal curve data. At 4.0 L/min, the baseline and optimized adjustable ranges are 4.353 and 23.177 MPa, respectively. The mean increase in pressure drop at the four end points is 19.710 MPa, with a maximum of 20.115 MPa at 4.0 L/min and 0.9 A.
 
 3. Citation and reuse
 
