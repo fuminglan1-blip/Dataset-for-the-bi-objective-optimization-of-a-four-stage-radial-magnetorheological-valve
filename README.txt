@@ -3,36 +3,16 @@ Dataset for the bi-objective optimization of a four-stage radial magnetorheologi
 Related article
 Balancing maximum and zero-field pressure drops in a magnetorheological valve with four radial flow stages
 
-Authors in manuscript order
-Fuming Lan, Yanfang Yang, Liang Shu, Nan Li and Menglun Tao
-
-Fuming Lan, Yanfang Yang, Nan Li and Menglun Tao
-School of Transportation and Logistics Engineering, Wuhan University of Technology, Wuhan 430063, Hubei, China
-
-Liang Shu
-Zhejiang Key Laboratory of Smart Low-voltage Apparatus and New Energy Application, Wenzhou University, Wenzhou 325035, Zhejiang, China
-
-Corresponding author
-Liang Shu (shu22@wzu.edu.cn)
-
-Funding
-Zhejiang Provincial Talent Program (2023R5221)
-National Natural Science Foundation of China (52575133)
-
-License
-Creative Commons Attribution 4.0 International (CC BY 4.0)
-https://creativecommons.org/licenses/by/4.0/
-
 1. Scope and use
 
-The dataset covers valve design and optimization, magnetic field and pressure drop simulations, and comparisons of prototype pressure drops. The valve uses MRF-J25T magnetorheological fluid and a 600-turn excitation coil. The pressure drop curves cover 0–1.2 A in increments of 0.1 A. Flow rates range from 0.8 to 4.0 L/min. The simulation and prototype datasets are separate and should not be pooled as observations from a single experiment.
+The dataset covers valve design and optimization, magnetic field and pressure drop simulations, and comparisons of prototype pressure drops. The valve uses MRF-J25T magnetorheological fluid and a 600-turn excitation coil. The pressure drop curves cover 0–1.2 A in increments of 0.1 A. Flow rates range from 0.8 to 4.0 L/min. Simulation and prototype test datasets are provided in separate workbooks.
 
 2. Files, worksheets and variables
 
 01_CCD_and_response_surfaces.xlsx
 
 T2_CCD_40_runs (Tables 1 and 2, Fig. 3)
-Run numbers match the article. The dimensionless coded variables X₁–X₆ correspond, in order, to positioning disk thickness w, radius r₁ of damping disk I, central bore radius r₄, radial gap width g, thickness h of damping disk III and winding groove depth t. Table 1 maps each level to a physical dimension in mm. The center values are 10, 46, 8, 1.0, 10 and 7 mm. The corresponding increments are 1, 1, 1, 0.2, 1 and 1 mm. The 40 runs include six center runs. At 4.0 L/min, ΔPmax and ΔP₀ denote pressure drops in MPa at 1.2 and 0 A, respectively. The responses are transcribed from the article. No simulations were rerun for this worksheet.
+Run numbers match the article. The dimensionless coded variables X₁–X₆ correspond, in order, to positioning disk thickness w, radius r₁ of damping disk I, central bore radius r₄, radial gap width g, thickness h of damping disk III and winding groove depth t. Table 1 maps each level to a physical dimension in mm. The center values are 10, 46, 8, 1.0, 10 and 7 mm. The corresponding increments are 1, 1, 1, 0.2, 1 and 1 mm. The 40 runs include six center runs. At 4.0 L/min, ΔPmax and ΔP₀ denote pressure drops in MPa at 1.2 and 0 A, respectively. 
 
 T3_T4_Regression_ANOVA (Tables 3 and 4, Figs. 3 and 4)
 Each model uses coded variables and lists an intercept, six linear terms, 15 pairwise interactions and six squared terms. Coefficients are in MPa. Multiply each term by its coefficient and sum the products to obtain the fitted response. Negative values are stored as numbers and displayed with a mathematical minus sign. F is the overall regression test statistic and P is its significance probability. R², adjusted R² and predicted R² are dimensionless. Predicted R² uses leave-one-out cross-validation. Inequalities for P values follow the article.
@@ -42,7 +22,7 @@ Endpoint A maximizes ΔPmax and endpoint B minimizes ΔP₀. Pressure drops befo
 
 Fig6_Refined_Pareto_front (Fig. 6)
 Fig5_Initial_Pareto_front (Fig. 5)
-Candidate IDs refer to records in the same pooled set and do not indicate rank. Dimensions are in mm and predicted pressure drops in MPa. Only ε-constraint solutions have ε values. Blank entries indicate that ε does not apply. Fig. 5 lists 1165 initial non-dominated solutions and excludes the random starting population. Fig. 6 lists 1026 final non-dominated solutions, comprising 1006 retained NSGA-II solutions, one SQP endpoint and 19 ε-constraint solutions. Table 6 reports the dominated endpoint B. For refined endpoint A, Table 6 reports ΔPmax as 28.862783 MPa and the solution set records 28.8627838461539 MPa. Rounding the latter to six decimal places gives a difference of one unit in the last place. Both source values are preserved.
+Candidate IDs refer to records in the same pooled set and do not indicate rank. Dimensions are in mm and predicted pressure drops in MPa. Only ε-constraint solutions have ε values. Blank entries indicate that ε does not apply. Fig. 5 lists 1165 initial non-dominated solutions and excludes the random starting population. Fig. 6 lists 1026 final non-dominated solutions, comprising 1006 retained NSGA-II solutions, one SQP endpoint and 19 ε-constraint solutions. Table 6 reports the dominated endpoint B. Summary tables report rounded values for presentation, whereas the Pareto front worksheets retain full numerical precision.
 
 02_Simulation_data.xlsx
 
@@ -62,7 +42,7 @@ Fig11_Baseline (Fig. 11(a–d))
 The first column gives excitation current in A. The next four columns give pressure drop in MPa at 0.8, 1.6, 2.4 and 4.0 L/min, respectively. The optimized values retain three decimal places and the baseline values two. Match the two sheets by current and flow rate.
 
 T12_T13_Prototype_summary (Tables 12 and 13)
-The worksheet reports pressure drops at 1.2 and 0 A and the corresponding percentage changes. Percentage change = (optimized − baseline) / baseline × 100%. The calculation uses the two-decimal values in the article tables. Using the three-decimal curve data directly may give slightly different results. At 4.0 L/min, the baseline and optimized adjustable ranges are 6.28 and 20.57 MPa, respectively.
+The worksheet reports pressure drops at 1.2 and 0 A and the corresponding percentage changes. Percentage change = (optimized − baseline) / baseline × 100%. The calculation uses the two-decimal values in the article tables.  At 4.0 L/min, the baseline and optimized adjustable ranges are 6.28 and 20.57 MPa, respectively.
 
 3. Citation and reuse
 
